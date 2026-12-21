@@ -1,0 +1,263 @@
+:root {
+    --bg: #0b1b3a;
+    --card: #12264a;
+    --gold: #c9a227;
+    --gold-line: rgba(201, 162, 39, 0.3);
+    --gold-line-strong: rgba(201, 162, 39, 0.65);
+    --cream: #f4eee1;
+    --cream-72: rgba(244, 238, 225, 0.72);
+    --cream-55: rgba(244, 238, 225, 0.55);
+    --font-title: 'Reem Kufi', 'Cairo', system-ui, sans-serif;
+    --font-heading: 'El Messiri', 'Cairo', system-ui, sans-serif;
+    --font-text: 'Cairo', system-ui, -apple-system, 'Segoe UI', 'Noto Sans Arabic', sans-serif;
+    --font-ui: 'Almarai', 'Cairo', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+    background: var(--bg);
+    color: var(--cream);
+    font-family: var(--font-text);
+    font-size: 15px;
+    line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+}
+
+.portal {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 26px 20px 40px;
+}
+
+.portal-header {
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--gold-line);
+    margin-bottom: 26px;
+    text-align: center;
+}
+
+.portal-logos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.portal-logos img {
+    width: 66px;
+    height: 66px;
+    display: block;
+}
+
+.portal-title {
+    font-family: var(--font-title);
+    font-weight: 600;
+    font-size: 27px;
+    line-height: 1.45;
+    margin: 0 0 6px;
+    color: var(--cream);
+}
+
+.portal-kicker {
+    margin: 0 0 14px;
+    font-family: var(--font-ui);
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 0.02em;
+}
+
+.portal-intro {
+    margin: 0 auto;
+    max-width: 30em;
+    color: var(--cream-72);
+    font-size: 14px;
+}
+
+.portal-section { margin-bottom: 30px; }
+
+.portal-heading {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0 0 12px;
+    color: var(--cream);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.portal-heading::before {
+    content: "";
+    flex: none;
+    width: 7px;
+    height: 7px;
+    background: var(--gold);
+    border-radius: 2px;
+    transform: rotate(45deg);
+}
+
+.portal-hero {
+    background: var(--card);
+    border: 1px solid var(--gold-line);
+    border-radius: 16px;
+    padding: 10px;
+}
+
+.portal-hero-start {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    padding: 18px;
+    border: 1px dashed rgba(201, 162, 39, 0.45);
+    border-radius: 12px;
+    background: transparent;
+    color: var(--cream);
+    font: inherit;
+    text-align: center;
+    cursor: pointer;
+}
+
+.portal-hero-play {
+    width: 58px;
+    height: 58px;
+    border-radius: 999px;
+    border: 1px solid var(--gold-line-strong);
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    font-size: 16px;
+    padding-inline-start: 3px;
+}
+
+.portal-hero-title {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--gold);
+}
+
+.portal-hero-note { font-family: var(--font-ui); font-size: 13px; color: var(--cream-72); }
+
+.portal-depts { display: grid; gap: 10px; }
+
+.portal-card {
+    background: var(--card);
+    border: 1px solid rgba(201, 162, 39, 0.28);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: border-color 0.15s ease;
+}
+
+.portal-card.is-open { border-color: var(--gold-line-strong); }
+
+.portal-card-button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 66px;
+    padding: 14px 16px;
+    background: transparent;
+    border: 0;
+    color: var(--cream);
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+}
+
+.portal-card-button:focus-visible,
+.portal-hero-start:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: -2px;
+}
+
+.portal-number {
+    flex: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    border: 1px solid rgba(201, 162, 39, 0.55);
+    color: var(--gold);
+    display: grid;
+    place-items: center;
+    font-family: var(--font-ui);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.portal-name { font-family: var(--font-heading); font-size: 17px; font-weight: 600; line-height: 1.6; }
+
+.portal-icon { margin-inline-start: auto; flex: none; color: var(--gold); font-size: 12px; }
+
+.portal-player { padding: 0 10px 10px; }
+
+.portal-player video {
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+    background: #000000;
+}
+
+.portal-status {
+    margin: 0;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-family: var(--font-ui);
+    color: var(--cream-72);
+    font-size: 13px;
+}
+
+.portal-footer {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(201, 162, 39, 0.22);
+    font-family: var(--font-ui);
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--cream-55);
+}
+
+.portal-side { display: none; }
+
+@media (min-width: 768px) {
+    .portal { padding: 40px 32px 56px; }
+    .portal-logos { gap: 24px; margin-bottom: 24px; }
+    .portal-logos img { width: 82px; height: 82px; }
+    .portal-title { font-size: 34px; }
+    .portal-kicker { font-size: 14px; }
+    .portal-intro { font-size: 15px; }
+    .portal-heading { font-size: 21px; }
+    .portal-depts { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .portal-hero-start { aspect-ratio: 16 / 9; }
+}
+
+@media (min-width: 1024px) {
+    /* الاسم على الجنب: بعيد عن الحافة بمسافة كافية، ومش بيتقطع في أي مقاس */
+    .portal { padding-left: 64px; padding-right: 64px; }
+    .portal-side {
+        display: block;
+        position: fixed;
+        left: 26px;
+        top: 50%;
+        transform: translateY(-50%);
+        writing-mode: vertical-rl;
+        white-space: nowrap;
+        line-height: 1.5;
+        font-family: var(--font-ui);
+        color: rgba(244, 238, 225, 0.36);
+        font-size: 12px;
+        letter-spacing: 0.32em;
+    }
+}
