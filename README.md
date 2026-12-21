@@ -14,7 +14,7 @@
 
 | المكان في الصفحة | المسار |
 | --- | --- |
-| فيديو الكلية (فوق) | `videos/faculty-all-departments.mp4` |
+| فيديو الكلية (فوق) | `videos/faculty-overview.mp4` |
 | قسم تكنولوجيا التعليم والحاسب الآلي | `videos/dept-tech-edu.mp4` |
 | قسم الإعلام التربوي | `videos/dept-media.mp4` |
 | قسم التربية الموسيقية | `videos/dept-music.mp4` |
