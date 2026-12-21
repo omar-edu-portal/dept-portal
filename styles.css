@@ -244,20 +244,24 @@ body {
 }
 
 @media (min-width: 1024px) {
-    /* الاسم على الجنب: بعيد عن الحافة بمسافة كافية، ومش بيتقطع في أي مقاس */
     .portal { padding-left: 64px; padding-right: 64px; }
+    /* الاسم على الجنب: سطر عربي عادي متلفوف 90 درجة مع عقارب الساعة، فأول حرف يبقى تحت
+       والقراءة من تحت لفوق. مفيش writing-mode رأسي خالص عشان ميبقاش معتمد على سلوك المتصفح */
     .portal-side {
         display: block;
         position: fixed;
-        left: 26px;
+        left: 18px;
         top: 50%;
-        transform: translateY(-50%);
-        writing-mode: vertical-rl;
         white-space: nowrap;
+        writing-mode: horizontal-tb;
+        text-orientation: mixed;
+        transform-origin: center;
+        transform: translateY(-50%) rotate(90deg);
         line-height: 1.5;
         font-family: var(--font-ui);
         color: rgba(244, 238, 225, 0.36);
         font-size: 12px;
         letter-spacing: 0.32em;
+        pointer-events: none;
     }
 }
