@@ -25,11 +25,15 @@
     <section class="portal-section">
         <h2 class="portal-heading">الفيديو التعريفي</h2>
         <div class="portal-hero">
-            <button type="button" class="portal-hero-start" data-video="college.mp4">
-                <span class="portal-hero-play" aria-hidden="true">▶</span>
-                <span class="portal-hero-title">فيديو الكلية</span>
-                <span class="portal-hero-note">اضغط لمشاهدة الفيديو التعريفي للكلية.</span>
-            </button>
+            <div class="portal-media" data-src="videos/faculty-all-departments.mp4">
+                <video class="portal-video" controls preload="metadata" playsinline
+                       aria-label="الفيديو التعريفي لكلية التربية النوعية"></video>
+                <button type="button" class="portal-hero-start" data-start>
+                    <span class="portal-hero-play" aria-hidden="true">▶</span>
+                    <span class="portal-hero-title">فيديو الكلية والأقسام</span>
+                    <span class="portal-hero-note">اضغط لمشاهدة جولة على الكلية والأقسام الأربعة.</span>
+                </button>
+            </div>
         </div>
     </section>
 
@@ -37,32 +41,59 @@
         <h2 class="portal-heading">اختر القسم</h2>
         <div class="portal-depts">
             <div class="portal-card">
-                <button type="button" class="portal-card-button" aria-expanded="false" aria-controls="portal-panel-tech" data-video="tech.mp4">
+                <button type="button" class="portal-card-button" aria-expanded="false" aria-controls="portal-panel-tech">
                     <span class="portal-number" aria-hidden="true">١</span>
                     <span class="portal-name">تكنولوجيا التعليم والحاسب الآلي</span>
                     <span class="portal-icon" aria-hidden="true">▶</span>
                 </button>
+                <div class="portal-panel" id="portal-panel-tech" hidden>
+                    <div class="portal-media" data-src="videos/dept-tech-edu.mp4">
+                        <video class="portal-video" controls preload="metadata" playsinline
+                               aria-label="فيديو قسم تكنولوجيا التعليم والحاسب الآلي"></video>
+                    </div>
+                </div>
             </div>
+
             <div class="portal-card">
-                <button type="button" class="portal-card-button" aria-expanded="false" aria-controls="portal-panel-media" data-video="media.mp4">
+                <button type="button" class="portal-card-button" aria-expanded="false" aria-controls="portal-panel-media">
                     <span class="portal-number" aria-hidden="true">٢</span>
                     <span class="portal-name">الإعلام التربوي</span>
                     <span class="portal-icon" aria-hidden="true">▶</span>
                 </button>
+                <div class="portal-panel" id="portal-panel-media" hidden>
+                    <div class="portal-media" data-src="videos/dept-media.mp4">
+                        <video class="portal-video" controls preload="metadata" playsinline
+                               aria-label="فيديو قسم الإعلام التربوي"></video>
+                    </div>
+                </div>
             </div>
+
             <div class="portal-card">
-                <button type="button" class="portal-card-button" aria-expanded="false" aria-controls="portal-panel-music" data-video="music.mp4">
+                <button type="button" class="portal-card-button" aria-expanded="false" aria-controls="portal-panel-music">
                     <span class="portal-number" aria-hidden="true">٣</span>
                     <span class="portal-name">التربية الموسيقية</span>
                     <span class="portal-icon" aria-hidden="true">▶</span>
                 </button>
+                <div class="portal-panel" id="portal-panel-music" hidden>
+                    <div class="portal-media" data-src="videos/dept-music.mp4">
+                        <video class="portal-video" controls preload="metadata" playsinline
+                               aria-label="فيديو قسم التربية الموسيقية"></video>
+                    </div>
+                </div>
             </div>
+
             <div class="portal-card">
-                <button type="button" class="portal-card-button" aria-expanded="false" aria-controls="portal-panel-home-ec" data-video="home-ec.mp4">
+                <button type="button" class="portal-card-button" aria-expanded="false" aria-controls="portal-panel-home-ec">
                     <span class="portal-number" aria-hidden="true">٤</span>
                     <span class="portal-name">الاقتصاد المنزلي</span>
                     <span class="portal-icon" aria-hidden="true">▶</span>
                 </button>
+                <div class="portal-panel" id="portal-panel-home-ec" hidden>
+                    <div class="portal-media" data-src="videos/dept-home-economics.mp4">
+                        <video class="portal-video" controls preload="metadata" playsinline
+                               aria-label="فيديو قسم الاقتصاد المنزلي"></video>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
