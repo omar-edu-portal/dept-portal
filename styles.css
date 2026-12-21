@@ -147,7 +147,7 @@ body {
 
 .portal-hero-note { font-family: var(--font-ui); font-size: 13px; color: var(--cream-72); }
 
-.portal-depts { display: grid; gap: 10px; }
+.portal-depts { display: grid; gap: 10px; align-items: start; }
 
 .portal-card {
     background: var(--card);
@@ -198,13 +198,29 @@ body {
 
 .portal-icon { margin-inline-start: auto; flex: none; color: var(--gold); font-size: 12px; }
 
-.portal-player { padding: 0 10px 10px; }
+.portal-panel { padding: 0 10px 10px; }
 
-.portal-player video {
-    display: block;
+.portal-media { position: relative; }
+
+/* الفيديو مخفي لحد ما المستخدم يطلب تشغيله، فمفيش أي تحميل قبل كده */
+.portal-media .portal-video {
+    display: none;
     width: 100%;
+    aspect-ratio: 16 / 9;
     border-radius: 10px;
     background: #000000;
+}
+
+.portal-media.is-ready .portal-video { display: block; }
+
+.portal-media.is-ready .portal-hero-start { display: none; }
+
+.portal-error {
+    margin: 10px 0 0;
+    font-family: var(--font-ui);
+    font-size: 13px;
+    color: var(--gold);
+    text-align: center;
 }
 
 .portal-status {
@@ -240,6 +256,7 @@ body {
     .portal-intro { font-size: 15px; }
     .portal-heading { font-size: 21px; }
     .portal-depts { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .portal-card.is-open { grid-column: 1 / -1; }
     .portal-hero-start { aspect-ratio: 16 / 9; }
 }
 
